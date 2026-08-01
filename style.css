@@ -1,0 +1,42 @@
+body {
+background-color:rgb(192, 210, 225);
+background-image: linear-gradient(to bottom, midnightblue, darkblue);
+background-repeat: no-repeat;
+background-position:top center;
+font-family: monospace, sans-serif;
+}
+
+.page-header {
+    background-image: linear-gradient(to right, beige, rgb(225, 124, 87));
+    border-radius:16px;
+    text-align: center;
+    color: white
+}
+
+.fact-card {
+    background-color:rgb(8, 63, 111);
+    border-radius: 12px;
+    color: white;
+}
+
+.fact-card h2{
+    color: rgb(225, 124, 87)
+}
+
+.star {
+    width:60px;
+    height:60px;
+    background-color: yellow;
+    border-radius:50%;
+    animation: twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle {
+    from{background-color:yellow;}
+    to{background-color: white;}
+}
+
+.footer-text {
+    text-align:center;
+    color:rgb(225, 124, 87)
+}
